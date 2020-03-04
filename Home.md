@@ -7,7 +7,7 @@ Although platforms such as Arduino, Circuit Playground, and micro:bit significan
 
 # 
 # Site Map
-1. Getting to "Blinky" with a new MCU
+1. [Getting to "Blinky" with a new MCU](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/Getting-to-%22Blinky%22-with-a-new-MCU)
    - Recommended paths
    - Hobbyist friendly and industry-relevant MCUs
    - Introduction to an embedded developer's HW/SW tools
