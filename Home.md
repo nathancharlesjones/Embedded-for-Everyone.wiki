@@ -1,16 +1,29 @@
 # Welcome
-The Embedded-for-Everyone git repository is a collection of resources for the hobbyists, students, teachers, and makers who want to develop professional-grade embedded systems but who lack the resources of a commercial enterprise.
+The Embedded-for-Everyone git repository is a collection of resources for the hobbyists, students, teachers, and makers who want to develop professional-grade embedded systems but who lack the resources of a commercial enterprise. If you're tired of "printf" debugging or of projects whose cost is dominated by a $10-20 development board, then this is the spot for you.
 
-Although platforms such as Arduino, Circuit Playground, and micro:bit significantly lower the entry barrier to embedded systems and make for excellent means of rapidly prototyping new concepts, their per unit cost and lack of key development features such as source-level debugging make them unsuitable for market products and, as a result, they aren't often used in the embedded industry.
+(If, however, you've never built an embedded system in your life, then I do recommend starting by building a few projects with one of those $10-20 development boards. Preferably one that comes in a kit or, at least, with a published book that has something like "getting started" or "beginning" in the title. Once you know how to write, compile, and download a basic program; how to wire up a basic circuit on a breadboard; and how to use peripherals like GPIO, UART, SPI, or I2C, then come back here.)
 
+# Learning Objectives
+Building "professional-grade embedded systems" requires three broad skill sets, which guide the organization of this repository:
+1. Getting to "Blinky" with a new microcontroller (MCU)
+2. Developing application code for and debugging on that MCU
+3. Building a custom prototype on a PCB and connecting it to the rest of the device
 
+The rest of this site is organized so as to impart the things I've learned about each of these basic steps.
 
-# 
 # Site Map
 1. [Getting to "Blinky" with a new MCU](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/Getting-to-%22Blinky%22-with-a-new-MCU)
    - Recommended paths
    - Hobbyist friendly and industry-relevant MCUs
    - Introduction to an embedded developer's HW/SW tools
+   - Compatible toolchains
+   - Getting Started Guides
+        - PIC16/PIC18/dsPIC33
+        - MSP430
+        - XMC1100
+        - LPC845
+        - STM32G0
+        - ESP8266
 2. Developing application code / Debug?
    - Using ETL
    - Using libopencm3
@@ -27,22 +40,14 @@ Although platforms such as Arduino, Circuit Playground, and micro:bit significan
    - Sourcing parts and avoiding counterfeits
    - How to search for parts on Digikey
    - Interconnects
-4. Getting Started Guides
-   - PIC16/PIC18/dsPIC33
-   - MSP430
-   - XMC1100
-   - LPC845
-   - STM32G0
-   - ESP8266
-5. PCBs
-   - STM32G0 breakout board
-   - Prototyping boards
-        - Breadboard + panelized
-        - Stripboard + panelized
-6. Compatible toolchains
-7. Resources
+   - PCBs
+        - STM32G0 breakout board
+        - Prototyping boards
+             - Breadboard + panelized
+             - Stripboard + panelized
+4. Resources
    - Electronics Cookbook
    - MCU-specific
    - Making Embedded Systems
-8. Subscription notification
+5. Subscription notification
    - asdf
