@@ -1,2 +1,4 @@
 # Welcome
 The Embedded-for-Everyone git repository is a collection of resources for the hobbyists, students, teachers, and makers who want to develop professional-grade embedded systems but who lack the resources of a commercial enterprise. Although platforms such as Arduino, Circuit Playground, and micro:bit significantly lower the entry barrier to embedded systems and make for excellent means of rapidly prototyping new concepts, their per unit cost and lack of key development features such as source-level debugging make them unsuitable for market products and, as a result, they aren't often used in the embedded industry. The Embedded-for-Everyone git repository aims to take the MCUs used most frequently in the embedded industry, those manufactured by companies such as Microchip, ST Microelectronics, Cypress, and others,
+# Site Map
+asdfasdfsad fsad fsadf 
