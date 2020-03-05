@@ -6,31 +6,29 @@ It's assumed that the reader is familiar with embedded systems development and h
 # Learning Objectives
 Building "professional-grade embedded systems" requires three broad skill sets, which guide the organization of this repository:
 1. Getting to "Blinky" with a new microcontroller (MCU)
-2. Developing application code for (and debugging) that MCU
+2. Developing application code for (and debugging) an MCU
 3. Building a custom prototype on a breadboard or PCB and connecting it to the rest of the device
 
 The rest of this site is organized so as to impart the things I've learned about each of these basic steps.
 
 # Highlights
-- 10 recommended ways to advance from an educational MCU to an industry-relevant MCU
-- 10 hobbyist-friendly development platforms for less than $8
+- [The 5 best MCUs to start with when advancing beyond an educational platform](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#recommendations-for-moving-beyond-an-educational-platform)
+- [24+ hobbyist-friendly development platforms for less than $10](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#step-2-pick-a-new-mcu)
 - How to create your own MCU breakout boards
 - 10 best libraries to quickly develop application code
 
 # Site Map
 1. [Getting to "Blinky" with a new MCU](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/Getting-to-%22Blinky%22-with-a-new-MCU)
-   - Recommended paths
-   - Hobbyist friendly and industry-relevant MCUs
-   - Introduction to an embedded developer's HW/SW tools
-   - Compatible toolchains
-   - Getting Started Guides
-        - PIC16/PIC18/dsPIC33
-        - MSP430
-        - XMC1100
-        - LPC845
-        - STM32G0
-        - ESP8266
-2. Developing application code / Debug?
+   - Step 1: Understand the Parts of an Embedded Toolchain
+   - Step 2: Pick a New MCU
+   - Step 3: Find a "Getting Started" Guide
+        - [Getting Started with the PIC16/PIC18/dsPIC33]()
+        - [Getting Started with the MSP430]()
+        - [Getting Started with the XMC2GO (XMC1100)]()
+        - [Getting Started with the LPC845]()
+        - [Getting Started with the STM32G0]()
+        - [Getting Started with the ESP8266]()
+2. Developing application code for (and debugging) an MCU
    - Using ETL
    - Using libopencm3
    - Unit tests?
@@ -38,7 +36,7 @@ The rest of this site is organized so as to impart the things I've learned about
    - Other libraries?
    - Debug tools: RTT, SWV, Semi-hosting, UART, AD2, uC/Probe, Segger System Viewer
    - General debugging tips
-3. Building custom PCBs / devices
+3. Building a custom prototype on a breadboard or PCB and connecting it to the rest of the device
    - PCB design: Find a good book
    - Ordering and using the prototyping boards
    - Ordering and using the breakout boards
