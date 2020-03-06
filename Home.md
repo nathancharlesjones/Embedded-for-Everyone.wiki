@@ -43,7 +43,7 @@ The rest of this site is organized so as to impart the things I've learned about
      - [Tips when searching for parts](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#tips-when-searching-for-parts)
    - [Step 2: Build the circuit on a breadboard](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#step-2-build-the-circuit-on-a-breadboard)
    - [Step 3: Lay out the PCB or get a protoboard](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#step-3-lay-out-the-pcb-or-get-a-protoboard)
-     - [Custom stripboard and breadboard-style protoboard]()
+     - [Custom stripboard and breadboard-style protoboard](https://github.com/nathancharlesjones/Embedded-for-Everyone/tree/master/Printed-Circuit-Boards/Prototyping-PCBs)
    - [Step 4: Order the PCB](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#step-4-order-the-pcb)
    - [Step 5: Assemble the PCB](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#step-5-assemble-the-pcb)
 4. Resources
