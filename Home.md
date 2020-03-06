@@ -18,16 +18,17 @@ The rest of this site is organized so as to impart the things I've learned about
 - 10 best libraries to quickly develop application code
 
 # Site Map
-1. [Getting to "Blinky" with a new MCU](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/Getting-to-%22Blinky%22-with-a-new-MCU)
-   - Step 1: Understand the Parts of an Embedded Toolchain
-   - Step 2: Pick a New MCU
-   - Step 3: Find a "Getting Started" Guide
+[1. Getting to "Blinky" with a new MCU](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU)
+   - [Step 1: Understand the Parts of an Embedded Toolchain](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#step-1-understand-the-parts-of-an-embedded-toolchain)
+   - [Step 2: Pick a New MCU](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#step-2-pick-a-new-mcu)
+   - [Step 3: Find a "Getting Started" Guide](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#step-3-find-a-getting-started-guide)
         - [Getting Started with the PIC16/PIC18/dsPIC33]()
         - [Getting Started with the MSP430]()
         - [Getting Started with the XMC2GO (XMC1100)]()
         - [Getting Started with the LPC845]()
         - [Getting Started with the STM32G0]()
         - [Getting Started with the ESP8266]()
+   - [Recommendations for Moving Beyond an Educational Platform](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#recommendations-for-moving-beyond-an-educational-platform)
 2. Developing application code for (and debugging) an MCU
    - Using ETL
    - Using libopencm3
