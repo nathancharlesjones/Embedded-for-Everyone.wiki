@@ -37,22 +37,13 @@ The rest of this site is organized so as to impart the things I've learned about
    - Other libraries?
    - Debug tools: RTT, SWV, Semi-hosting, UART, AD2, uC/Probe, Segger System Viewer
    - General debugging tips
-3. Building a custom prototype on a breadboard or PCB and connecting it to the rest of the device
-   - PCB design: Find a good book
-   - Ordering and using the prototyping boards
-   - Ordering and using the breakout boards
-   - PCB assembly services
-   - Sourcing parts and avoiding counterfeits
-   - How to search for parts on Digikey
-   - Interconnects
-   - PCBs
-        - STM32G0 breakout board
-        - Prototyping boards
-             - Breadboard + panelized
-             - Stripboard + panelized
+3. [Building a custom prototype on a breadboard or PCB and connecting it to the rest of the device](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device)
+   - [Step 1: Find the right parts](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#step-1-find-the-right-parts)
+     - [Sourcing parts and avoiding counterfeits](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#sourcing-parts-and-avoiding-counterfeits)
+     - [Tips when searching for parts](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#tips-when-searching-for-parts)
+   - [Step 2: Build the circuit on a breadboard](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#step-2-build-the-circuit-on-a-breadboard)
+   - [Step 3: Lay out the PCB or get a protoboard](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#step-3-lay-out-the-pcb-or-get-a-protoboard)
+     - [Custom stripboard and breadboard-style protoboard](); ~$0.25/board from JLCPCB or MakerFabs
+   - [Step 4: Order the PCB](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#step-4-order-the-pcb)
+   - [Step 5: Assemble the PCB](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#step-5-assemble-the-pcb)
 4. Resources
-   - Electronics Cookbook
-   - MCU-specific
-   - Making Embedded Systems
-5. Subscription notification
-   - asdf
