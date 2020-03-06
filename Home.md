@@ -46,4 +46,4 @@ The rest of this site is organized so as to impart the things I've learned about
      - [Custom stripboard and breadboard-style protoboard](https://github.com/nathancharlesjones/Embedded-for-Everyone/tree/master/Printed-Circuit-Boards/Prototyping-PCBs)
    - [Step 4: Order the PCB](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#step-4-order-the-pcb)
    - [Step 5: Assemble the PCB](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#step-5-assemble-the-pcb)
-4. Resources
+4. [Resources](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/4.-Resources)
