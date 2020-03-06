@@ -7,7 +7,7 @@ It's assumed that the reader is familiar with embedded systems development and h
 Building "professional-grade embedded systems" requires three broad skill sets, which guide the organization of this repository:
 1. Getting to "Blinky" with a new microcontroller (MCU)
 2. Developing application code for (and debugging) an MCU
-3. Building a custom prototype on a breadboard or PCB and connecting it to the rest of the device
+3. Building a circuit on a PCB and connecting it to the rest of the embedded device
 
 The rest of this site is organized so as to impart the things I've learned about each of these basic steps.
 
