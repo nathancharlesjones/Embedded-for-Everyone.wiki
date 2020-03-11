@@ -12,7 +12,6 @@ More information about each PCB can be found at their respective git repositorie
 ![](https://github.com/nathancharlesjones/Embedded-for-Everyone/blob/master/Supporting-documents/Embedded-toolchain-full.png)
 
 ## [STM32G0 breakout board](https://github.com/nathancharlesjones/STM32G0-Breakout-Boards.git)
-![](https://github.com/nathancharlesjones/Embedded-for-Everyone/blob/master/Supporting-documents/Embedded-toolchain-full.png)
 
 ## [Breadboard, single](https://github.com/nathancharlesjones/Breadboard-single.git)
 ![](https://github.com/nathancharlesjones/Embedded-for-Everyone/blob/master/Supporting-documents/Embedded-toolchain-full.png)
