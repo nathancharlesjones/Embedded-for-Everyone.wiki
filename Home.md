@@ -37,7 +37,8 @@ The rest of this site is organized so as to impart the things I've learned about
 - [The 5 best MCUs to start with when advancing beyond an educational platform](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#recommendations-for-moving-beyond-an-educational-platform)
 - [24+ hobbyist-friendly MCUs and development platforms for less than $8](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#step-2-pick-a-new-mcu)
 - [How to create custom MCU breakout boards for less than $4](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#ordering-an-assembled-pcb)
-- 10 best libraries to quickly develop application code
+- The NUM best libraries to quickly develop application code
+- The NUM best debugging tools and strategies to quickly locate errant bugs
 
 # Site Map
 1. [Getting to "Blinky" with a new MCU](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU)
