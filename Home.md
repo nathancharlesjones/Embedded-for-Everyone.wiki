@@ -51,13 +51,22 @@ The rest of this site is organized so as to impart the things I've learned about
         - [Getting Started with the STM32G0](https://github.com/nathancharlesjones/Embedded-for-Everyone/blob/master/Getting-Started-Guides/STM32G031J6/Getting%20Started%20with%20the%20STM32G031J6.pdf)
         - [Getting Started with the ESP8266]()
    - [Recommendations for Moving Beyond an Educational Platform](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#recommendations-for-moving-beyond-an-educational-platform)
-2. Developing application code for (and debugging) an MCU
-   - Using ETL
-   - Using libopencm3
-   - Unit tests?
-   - Version control?
-   - Other libraries?
-   - Debug tools: RTT, SWV, Semi-hosting, UART, AD2, uC/Probe, Segger System Viewer
+2. [Developing application code for (and debugging) an MCU](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/2.-Developing-application-code-for-(and-debugging)-an-MCU)
+   - Software development kits (SDKs)
+     - Finding and using a hardware abstraction layer (HAL)
+     - Finding and using other SDKs
+   - Debugging tools
+     - Multimeter
+     - Debug adapter
+       - Breakpoints, watchpoints, memory inspection
+       - Semi-hosting, RTT, SWO
+     - UART (i.e. "printf" debugging)
+     - Oscilloscope
+     - Logic analyzer
+       - "Bit twiddling"
+     - uC/Probe
+     - Segger System Viewer
+     - Digilent Analog Discovery 2
    - General debugging tips
 3. [Building a custom prototype on a breadboard or PCB and connecting it to the rest of the device](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device)
    - [Step 1: Find the right parts](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#step-1-find-the-right-parts)
