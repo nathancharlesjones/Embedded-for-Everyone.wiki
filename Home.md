@@ -1,4 +1,4 @@
-> “I was taught to endure labor, to want little, and to do things myself.” –Marcus Aurelius
+> “I was taught to endure labor, to want little, and to do things myself.” –Marcus Aurelius<sup>1</sup>
 
 # Welcome
 The Embedded-for-Everyone git repository is a collection of resources for the hobbyists, students, teachers, and makers who want to develop professional-grade embedded systems but who lack the resources of a commercial enterprise. If you're tired of "printf" debugging or of projects whose cost is dominated by a $10-20 development board, or if you're interested in working with industry-relevant embedded systems, then this is the spot for you.
@@ -49,3 +49,6 @@ The rest of this site is organized so as to impart the things I've learned about
    - [Step 4: Order the PCB](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#step-4-order-the-pcb)
    - [Step 5: Assemble the PCB](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#step-5-assemble-the-pcb)
 4. [Resources](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/4.-Resources)
+
+Notes:
+1. ["The Art of Manliness - Manvotionals: Timeless Wisdom and Advice on Living the 7 Manly Virtues", by Brett and Kate McKay](https://www.amazon.com/Art-Manliness-Manvotionals-Timeless-Virtues/dp/1440312001/ref=sr_1_1?keywords=manvotionals&qid=1583937242&sr=8-1)
