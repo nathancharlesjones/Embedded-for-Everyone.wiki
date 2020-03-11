@@ -1,3 +1,5 @@
+> “I was taught to endure labor, to want little, and to do things myself.” –Marcus Aurelius
+
 # Welcome
 The Embedded-for-Everyone git repository is a collection of resources for the hobbyists, students, teachers, and makers who want to develop professional-grade embedded systems but who lack the resources of a commercial enterprise. If you're tired of "printf" debugging or of projects whose cost is dominated by a $10-20 development board, or if you're interested in working with industry-relevant embedded systems, then this is the spot for you.
 
