@@ -9,18 +9,19 @@ It's assumed that the reader is familiar with embedded systems development and h
 More information about each PCB can be found at their respective git repositories:
 
 ## [STM32F030F4P6 breakout board](https://github.com/nathancharlesjones/STM32F030F4P6-breakout-board.git)
-![](https://github.com/nathancharlesjones/Embedded-for-Everyone/blob/master/Supporting-documents/Embedded-toolchain-full.png)
+![](https://github.com/nathancharlesjones/STM32F030F4P6-breakout-board/blob/master/STM32F030F4P6_PCB.png)
 
 ## [STM32G0 breakout board](https://github.com/nathancharlesjones/STM32G0-Breakout-Boards.git)
+![](https://github.com/nathancharlesjones/STM32G0-Breakout-Boards/blob/master/STM32G031J6M6_PCB.png)
 
 ## [Breadboard, single](https://github.com/nathancharlesjones/Breadboard-single.git)
 ![](https://github.com/nathancharlesjones/Embedded-for-Everyone/blob/master/Supporting-documents/Embedded-toolchain-full.png)
 
 ## [Breadboard, panelized](https://github.com/nathancharlesjones/Breadboard-panelized.git)
-![](https://github.com/nathancharlesjones/Embedded-for-Everyone/blob/master/Supporting-documents/Embedded-toolchain-full.png)
+![](https://github.com/nathancharlesjones/Breadboard-single/blob/master/Breadboard-Single_PCB.png)
 
 ## [Stripboard, single](https://github.com/nathancharlesjones/Stripboard-single.git)
-![](https://github.com/nathancharlesjones/Embedded-for-Everyone/blob/master/Supporting-documents/Embedded-toolchain-full.png)
+![](https://github.com/nathancharlesjones/Stripboard-single/blob/master/Stripboard-Single_PCB.png)
 
 ## [Stripboard, panelized](https://github.com/nathancharlesjones/Stripboard-panelized.git)
 ![](https://github.com/nathancharlesjones/Embedded-for-Everyone/blob/master/Supporting-documents/Embedded-toolchain-full.png)
