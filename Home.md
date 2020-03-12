@@ -31,7 +31,7 @@ Building "professional-grade embedded systems" requires three broad skill sets, 
 2. Developing application code for (and debugging) an MCU
 3. Building a circuit on a PCB and connecting it to the rest of the embedded device
 
-The rest of this site is organized so as to impart the things I've learned about each of these basic steps.
+The rest of this site is organized so as to impart the things I've learned about each of these broad steps.
 
 # Highlights
 - [The 5 best MCUs to start with when advancing beyond an educational platform](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#recommendations-for-moving-beyond-an-educational-platform)
