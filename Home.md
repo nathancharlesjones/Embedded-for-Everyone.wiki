@@ -1,7 +1,8 @@
-> “I was taught to endure labor, to want little, and to do things myself.” –Marcus Aurelius<sup>1</sup>
+![](https://github.com/nathancharlesjones/Embedded-for-Everyone/blob/master/Supporting-documents/Yo%2C%20PNG.png)
 
-# Welcome
 The Embedded-for-Everyone git repository is a collection of resources for the hobbyists, students, teachers, and makers who want to develop professional-grade embedded systems but who lack the resources of a commercial enterprise. If you're tired of "printf" debugging or of projects whose cost is dominated by a $10-20 development board, or if you're interested in working with industry-relevant embedded systems, then this is the spot for you.
+
+> “I was taught to endure labor, to want little, and to do things myself.” –Marcus Aurelius<sup>1</sup>
 
 It's assumed that the reader is familiar with embedded systems development and has already built a few projects using an introductory platform such as [Arduino](https://www.arduino.cc/), [Circuit Playground](https://learn.adafruit.com/introducing-circuit-playground/overview), or [micro:bit](https://microbit.org/). If, however, you've never built an embedded system in your life, then I do recommend starting by building a few projects with one of those "$10-20 development boards". Preferably one that comes in a kit or, at least, with a published book that has something like "getting started" or "beginning" in the title. Once you know how to write, compile, and download a basic program; how to wire up a basic circuit on a breadboard; and how to use peripherals like GPIO, UART, SPI, or I2C, then come back here.
 
@@ -79,8 +80,6 @@ The rest of this site is organized so as to impart the things I've learned about
      - [Custom STM32G0 breakout board for ~$3.30 from JLCPCB](https://github.com/nathancharlesjones/Embedded-for-Everyone/tree/master/Printed-Circuit-Boards/Breakout-boards/STM32G0-Breakout-Boards)
    - [Step 5: Assemble the PCB](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#step-5-assemble-the-pcb)
 4. [Resources](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/4.-Resources)
-
-![](https://github.com/nathancharlesjones/Embedded-for-Everyone/blob/master/Supporting-documents/Yo%2C%20PNG.png)
 
 # Notes
 1. ["The Art of Manliness - Manvotionals: Timeless Wisdom and Advice on Living the 7 Manly Virtues", by Brett and Kate McKay](https://www.amazon.com/Art-Manliness-Manvotionals-Timeless-Virtues/dp/1440312001/ref=sr_1_1?keywords=manvotionals&qid=1583937242&sr=8-1)
