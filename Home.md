@@ -36,11 +36,10 @@ Building "professional-grade embedded systems" requires three broad skill sets, 
 The rest of this site is organized so as to impart the things I've learned about each of these broad steps.
 
 # Highlights
-- [The 3 best MCUs to start with when advancing beyond an educational platform](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#recommendations-for-moving-beyond-an-educational-platform)
+- [The MCU to start with when advancing beyond an educational platform](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#recommendations-for-moving-beyond-an-educational-platform)
 - [24+ hobbyist-friendly MCUs and development platforms for less than $8](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#step-2-pick-a-new-mcu)
+- The [9 best debugging tips](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/2.-Developing-application-code-for-(and-debugging)-an-MCU#general-debugging-tips) and the [4 best debugging tools](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/2.-Developing-application-code-for-(and-debugging)-an-MCU#debugging-tools-and-techniques) to quickly locate errant bugs
 - [How to create custom MCU breakout boards for less than $4](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#ordering-an-assembled-pcb)
-- The NUM best libraries to quickly develop application code
-- The NUM best debugging tools and strategies to quickly locate errant bugs
 
 # Site Map
 1. [Getting to "Blinky" with a new MCU](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU)
