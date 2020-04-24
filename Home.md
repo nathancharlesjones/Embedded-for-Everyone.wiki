@@ -39,7 +39,7 @@ The rest of this site is organized so as to impart the things I've learned about
 - [The MCU to start with when advancing beyond an educational platform](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#recommendations-for-moving-beyond-an-educational-platform)
 - [24+ hobbyist-friendly MCUs and development platforms for less than $8](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#step-2-pick-a-new-mcu)
 - The [9 best debugging tips](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/2.-Developing-application-code-for-(and-debugging)-an-MCU#general-debugging-tips) and the [4 best debugging tools](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/2.-Developing-application-code-for-(and-debugging)-an-MCU#debugging-tools-and-techniques) to quickly locate errant bugs
-- [How to create custom MCU breakout boards for less than $4](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#ordering-an-assembled-pcb), like this [STM32F0 breakout board](https://github.com/nathancharlesjones/Embedded-for-Everyone/tree/master/Printed-Circuit-Boards/Breakout-boards/STM32F030F4P6-Breakout-Boards) for ~$3.00 from JLCPCB or this [STM32G0 breakout board](https://github.com/nathancharlesjones/Embedded-for-Everyone/tree/master/Printed-Circuit-Boards/Breakout-boards/STM32G0-Breakout-Boards) for ~$3.30 (also from JLCPCB).
+- [How to create custom MCU breakout boards for less than $4](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#ordering-an-assembled-pcb), like this [STM32F0 breakout board](https://github.com/nathancharlesjones/STM32F030F4P6-breakout-board.git) for ~$3.00 from JLCPCB or this [STM32G0 breakout board](https://github.com/nathancharlesjones/STM32G0-Breakout-Boards.git) for ~$3.30 (also from JLCPCB).
 
 # Site Map
 1. [Getting to "Blinky" with a new MCU](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU)
@@ -77,8 +77,8 @@ The rest of this site is organized so as to impart the things I've learned about
    - [Step 3: Lay out the PCB or get a protoboard](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#step-3-lay-out-the-pcb-or-get-a-protoboard)
      - [Custom stripboard and breadboard-style protoboards](https://github.com/nathancharlesjones/Embedded-for-Everyone/tree/master/Printed-Circuit-Boards/Prototyping-PCBs)
    - [Step 4: Order the PCB](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#step-4-order-the-pcb)
-     - [Custom STM32F0 breakout board for ~$3.00 from JLCPCB](https://github.com/nathancharlesjones/Embedded-for-Everyone/tree/master/Printed-Circuit-Boards/Breakout-boards/STM32F030F4P6-Breakout-Boards)
-     - [Custom STM32G0 breakout board for ~$3.30 from JLCPCB](https://github.com/nathancharlesjones/Embedded-for-Everyone/tree/master/Printed-Circuit-Boards/Breakout-boards/STM32G0-Breakout-Boards)
+     - [Custom STM32F0 breakout board for ~$3.00 from JLCPCB](https://github.com/nathancharlesjones/STM32F030F4P6-breakout-board.git)
+     - [Custom STM32G0 breakout board for ~$3.30 from JLCPCB](https://github.com/nathancharlesjones/STM32G0-Breakout-Boards.git)
    - [Step 5: Assemble the PCB](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#step-5-assemble-the-pcb)
 4. [Resources](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/4.-Resources)
 
