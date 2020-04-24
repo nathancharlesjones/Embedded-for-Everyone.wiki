@@ -19,13 +19,13 @@ More information about each PCB can be found at their respective git repositorie
 ![](https://github.com/nathancharlesjones/Breadboard-single/blob/master/Breadboard-Single_PCB.png)
 
 ## [Breadboard, panelized](https://github.com/nathancharlesjones/Breadboard-panelized.git)
-![](https://github.com/nathancharlesjones/Embedded-for-Everyone/blob/master/Supporting-documents/Embedded-toolchain-full.png)
+IMAGE UNDER CONSTRUCTION
 
 ## [Stripboard, single](https://github.com/nathancharlesjones/Stripboard-single.git)
 ![](https://github.com/nathancharlesjones/Stripboard-single/blob/master/Stripboard-Single_PCB.png)
 
 ## [Stripboard, panelized](https://github.com/nathancharlesjones/Stripboard-panelized.git)
-![](https://github.com/nathancharlesjones/Embedded-for-Everyone/blob/master/Supporting-documents/Embedded-toolchain-full.png)
+IMAGE UNDER CONSTRUCTION
 
 # Learning Objectives
 Building "professional-grade embedded systems" requires three broad skill sets, which guide the organization of this repository:
