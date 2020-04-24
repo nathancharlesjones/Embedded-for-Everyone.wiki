@@ -46,35 +46,37 @@ The rest of this site is organized so as to impart the things I've learned about
 1. [Getting to "Blinky" with a new MCU](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU)
    - [Step 1: Understand the Parts of an Embedded Toolchain](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#step-1-understand-the-parts-of-an-embedded-toolchain)
    - [Step 2: Pick a New MCU](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#step-2-pick-a-new-mcu)
+      - [DIP](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#1-dip)
+      - [MCU breakout/development boards](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#2-mcu-breakoutdevelopment-boards)
+      - [SOIC/PLCC/SDIP](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#3-soicplccsdip)
+      - [All other device packages](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#4-all-other-device-packages)
    - [Step 3: Find a "Getting Started" Guide](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#step-3-find-a-getting-started-guide)
-        - [Getting Started with the PIC16/PIC18/dsPIC33](https://github.com/nathancharlesjones/Embedded-for-Everyone/blob/master/Getting-Started-Guides/PIC16-PIC18-dsPIC33)
-        - [Getting Started with the MSP430](https://github.com/nathancharlesjones/Embedded-for-Everyone/blob/master/Getting-Started-Guides/MSP430)
-        - [Getting Started with the XMC2GO (XMC1100)](https://github.com/nathancharlesjones/Embedded-for-Everyone/blob/master/Getting-Started-Guides/XMC2GO_XMC1100)
-        - [Getting Started with the LPC845](https://github.com/nathancharlesjones/Embedded-for-Everyone/tree/master/Getting-Started-Guides/LPC845-BRK)
-        - [Getting Started with the STM32G0](https://github.com/nathancharlesjones/Embedded-for-Everyone/blob/master/Getting-Started-Guides/STM32G031J6/Getting%20Started%20with%20the%20STM32G031J6.pdf)
+      - [Getting Started with the PIC16/PIC18/dsPIC33](https://github.com/nathancharlesjones/Embedded-for-Everyone/blob/master/Getting-Started-Guides/PIC16-PIC18-dsPIC33)
+      - [Getting Started with the MSP430](https://github.com/nathancharlesjones/Embedded-for-Everyone/blob/master/Getting-Started-Guides/MSP430)
+      - [Getting Started with the XMC2GO (XMC1100)](https://github.com/nathancharlesjones/Embedded-for-Everyone/blob/master/Getting-Started-Guides/XMC2GO_XMC1100)
+      - [Getting Started with the LPC845](https://github.com/nathancharlesjones/Embedded-for-Everyone/tree/master/Getting-Started-Guides/LPC845-BRK)
+      - [Getting Started with the STM32G0](https://github.com/nathancharlesjones/Embedded-for-Everyone/blob/master/Getting-Started-Guides/STM32G031J6/Getting%20Started%20with%20the%20STM32G031J6.pdf)
    - [Recommendations for Moving Beyond an Educational Platform](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#recommendations-for-moving-beyond-an-educational-platform)
 2. [Developing application code for (and debugging) an MCU](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/2.-Developing-application-code-for-(and-debugging)-an-MCU)
-   - Software development kits (SDKs)
-     - Finding and using a hardware abstraction layer (HAL)
-     - Finding and using other SDKs
-   - Software architectures and design patterns
-   - Debugging tools
-     - Multimeter
-     - Debug adapter
-     - UART (i.e. "printf" debugging)
-     - Oscilloscope
-     - Logic analyzer
-     - uC/Probe
-     - Segger System Viewer
-     - Digilent Analog Discovery 2
-   - General debugging tips
-3. [Building a custom prototype on a breadboard or PCB and connecting it to the rest of the device](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device)
+   - [Software development kits (SDKs)](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/2.-Developing-application-code-for-(and-debugging)-an-MCU#software-development-kits-sdks)
+      - [Finding Start-up Code and a HAL](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/2.-Developing-application-code-for-(and-debugging)-an-MCU#finding-start-up-code-and-a-hal)
+      - [Finding Middleware and Drivers](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/2.-Developing-application-code-for-(and-debugging)-an-MCU#finding-middleware-and-drivers)
+      - [A Short List of Useful SDKs](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/2.-Developing-application-code-for-(and-debugging)-an-MCU#a-short-list-of-useful-sdks)
+      - [Using SDKs](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/2.-Developing-application-code-for-(and-debugging)-an-MCU#using-an-sdk)
+   - [Software architectures and design patterns](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/2.-Developing-application-code-for-(and-debugging)-an-MCU#software-architectures-and-design-patterns)
+   - [General Debugging Tips](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/2.-Developing-application-code-for-(and-debugging)-an-MCU#general-debugging-tips)
+   - [Debugging Tools and Techniques](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/2.-Developing-application-code-for-(and-debugging)-an-MCU#debugging-tools-and-techniques)
+      - [Multimeter](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/2.-Developing-application-code-for-(and-debugging)-an-MCU#multimeter)
+      - [Debug adapter](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/2.-Developing-application-code-for-(and-debugging)-an-MCU#debug-adapter)
+      - [Multi-function Instrument](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/2.-Developing-application-code-for-(and-debugging)-an-MCU#multi-function-instrument)
+      - [USB-to-UART bridge or Multi-protocol Adapter](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/2.-Developing-application-code-for-(and-debugging)-an-MCU#usb-to-uart-bridge-or-multi-protocol-adapter)
+3. [Building a circuit on a PCB and connecting it to the rest of the embedded device](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device)
    - [Step 1: Find the right parts](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#step-1-find-the-right-parts)
      - [Sourcing parts and avoiding counterfeits](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#sourcing-parts-and-avoiding-counterfeits)
      - [Tips when searching for parts](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#tips-when-searching-for-parts)
    - [Step 2: Build the circuit on a breadboard](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#step-2-build-the-circuit-on-a-breadboard)
    - [Step 3: Lay out the PCB or get a protoboard](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#step-3-lay-out-the-pcb-or-get-a-protoboard)
-     - [Custom stripboard and breadboard-style protoboard](https://github.com/nathancharlesjones/Embedded-for-Everyone/tree/master/Printed-Circuit-Boards/Prototyping-PCBs)
+     - [Custom stripboard and breadboard-style protoboards](https://github.com/nathancharlesjones/Embedded-for-Everyone/tree/master/Printed-Circuit-Boards/Prototyping-PCBs)
    - [Step 4: Order the PCB](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#step-4-order-the-pcb)
      - [Custom STM32F0 breakout board for ~$3.00 from JLCPCB](https://github.com/nathancharlesjones/Embedded-for-Everyone/tree/master/Printed-Circuit-Boards/Breakout-boards/STM32F030F4P6-Breakout-Boards)
      - [Custom STM32G0 breakout board for ~$3.30 from JLCPCB](https://github.com/nathancharlesjones/Embedded-for-Everyone/tree/master/Printed-Circuit-Boards/Breakout-boards/STM32G0-Breakout-Boards)
