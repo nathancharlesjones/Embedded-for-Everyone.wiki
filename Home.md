@@ -6,6 +6,8 @@ The Embedded-for-Everyone git repository is a collection of resources for the ho
 
 It's assumed that the reader is familiar with embedded systems development and has already built a few projects using an introductory platform such as [Arduino](https://www.arduino.cc/), [Circuit Playground](https://learn.adafruit.com/introducing-circuit-playground/overview), or [micro:bit](https://microbit.org/). If, however, you've never built an embedded system in your life, then I do recommend starting by building a few projects with one of those "$10-20 development boards". Preferably one that comes in a kit or, at least, with a published book that has something like "getting started" or "beginning" in the title. Once you know how to write, compile, and download a basic program; how to wire up a basic circuit on a breadboard; and how to use peripherals like GPIO, UART, SPI, or I2C, then come back here.
 
+Special thanks to my advisor, Professor Alexander Dean of North Carolina State University, for his guidance, counsel, and patience. Also to my wife and son for their love and support and for putting up with me this whole time.
+
 # If you've found this wiki after following a link on a PCB...
 More information about each PCB can be found at their respective git repositories:
 
@@ -38,8 +40,14 @@ The rest of this site is organized so as to impart the things I've learned about
 # Highlights
 - [The easiest MCU to start with when advancing beyond an educational platform](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#recommendations-for-moving-beyond-an-educational-platform)
 - [24+ hobbyist-friendly MCUs and development platforms for less than $8](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#step-2-pick-a-new-mcu)
+- [How to set up the toolchains for, and blink an LED with, 6 MCUs that cost $6.12 or less](https://github.com/nathancharlesjones/Embedded-for-Everyone/tree/master/Getting-Started-Guides)
+    - Instructions for using 11 different toolchains
+    - 14 starter projects
 - The [9 best debugging tips](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/2.-Developing-application-code-for-(and-debugging)-an-MCU#general-debugging-tips) and the [4 best debugging tools](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/2.-Developing-application-code-for-(and-debugging)-an-MCU#debugging-tools-and-techniques) to quickly locate errant bugs
-- [How to create custom MCU breakout boards for less than $4](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#ordering-an-assembled-pcb), like this [STM32F0 breakout board](https://github.com/nathancharlesjones/STM32F030F4P6-breakout-board.git) for ~$3.00 from JLCPCB or this [STM32G0 breakout board](https://github.com/nathancharlesjones/STM32G0-Breakout-Boards.git) for ~$3.30 (also from JLCPCB).
+- [How to create custom MCU breakout boards for less than $4](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/3.-Building-a-circuit-on-a-PCB-and-connecting-it-to-the-rest-of-the-embedded-device#ordering-an-assembled-pcb), like:
+    - this [STM32F0 breakout board](https://github.com/nathancharlesjones/STM32F030F4P6-breakout-board.git) for ~$3.00 from JLCPCB or
+    - this [STM32G0 breakout board](https://github.com/nathancharlesjones/STM32G0-Breakout-Boards.git) for ~$3.30 (also from JLCPCB).
+- [4 custom stripboards and breadboard-style protoboards for ~$0.50 apiece](https://github.com/nathancharlesjones/Embedded-for-Everyone/tree/master/Printed-Circuit-Boards/Prototyping-PCBs)
 
 # Site Map
 1. [Getting to "Blinky" with a new MCU](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU)
