@@ -39,7 +39,7 @@ The rest of this site is organized so as to impart the things I've learned about
 
 # Highlights
 - [The easiest MCU to start with when advancing beyond an educational platform](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#recommendations-for-moving-beyond-an-educational-platform)
-- [24+ hobbyist-friendly MCUs and development platforms for less than $8](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#step-2-pick-a-new-mcu)
+- [24+ hobbyist-friendly MCUs and development platforms for less than $8](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#1-dip)
 - [How to set up the toolchains for, and blink an LED with, 6 MCUs that cost $6.12 or less](https://github.com/nathancharlesjones/Embedded-for-Everyone/tree/master/Getting-Started-Guides)
     - Instructions for using 11 different toolchains
     - 14 starter projects
