@@ -1,5 +1,5 @@
 <details>
-<summary>1. [Getting to "Blinky" with a new MCU](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU)</summary>
+<summary><a href="https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU">1. Getting to "Blinky" with a new MCU</a></summary>
 <br>
    - [Step 1: Understand the Parts of an Embedded Toolchain](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#step-1-understand-the-parts-of-an-embedded-toolchain)
    - [Step 2: Pick a New MCU](https://github.com/nathancharlesjones/Embedded-for-Everyone/wiki/1.-Getting-to-%22Blinky%22-with-a-new-MCU#step-2-pick-a-new-mcu)
